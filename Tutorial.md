@@ -1,5 +1,6 @@
 Welcome to the ScrungularWindowing wiki!
-# i am not going to help you
+
+# How to make a simple window
 
 okay fine
 
@@ -45,4 +46,6 @@ int WINAPI WinMain(HINSTANCE hInstance, // this is the instance of the window
 
 this is a small cpp project that uses scrungular to make a window appear. i hope you can infer what this is saying. all you have to do is make winmain with standard parameters, within the function you must declare the window handle, window class and message thing. after that you need to set the window and then create the window after that (in a while loop) use the event handelr function. 
 
-# DOESNT HAVE GRAPHICS API SUPPORT YET!
+# TODO: How to make a window with DirectX 9 capabilities 
+
+CANNOT DO ABOVE BECAUSE SCRUNGULAR CURRENTLY DOESNT HAVE GRAPHICS API SUPPORT!
