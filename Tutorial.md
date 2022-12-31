@@ -10,10 +10,7 @@ okay fine
 #include <Agartha/Scrungular.h> 
 
 // the entry point for any Windows program
-int WINAPI WinMain(HINSTANCE hInstance, // this is the instance of the window
-    HINSTANCE hPrevInstance, // this is the previous instance of the window (its useless but legacy code)
-    LPSTR lpCmdLine, // i dont know
-    int nCmdShow) // int for showing command line (i dont know how to make it work
+int smain()
 {
     // the handle for the window, filled by a function in scrungular
     HWND hWnd{};
@@ -44,7 +41,7 @@ int WINAPI WinMain(HINSTANCE hInstance, // this is the instance of the window
 
 
 
-this is a small cpp project that uses `scrungular` to make a `window` appear. i hope you can infer what this is saying. all you have to do is make `winmain` with standard parameters, within the function you must declare the `window handle`, `window class` and `message` thing. after that you need to `set the window` and then `create the window` after that (in a while loop) use the `event handler` function. 
+this is a small cpp project that uses `scrungular` to make a `window` appear. i hope you can infer what this is saying. all you have to do is make `smain` (macro for winmain) with standard parameters, within the function you must declare the `window handle`, `window class` and `message` thing. after that you need to `set the window` and then `create the window` after that (in a while loop) use the `event handler` function. 
 
 # TODO: How to make a window with DirectX 9 capabilities 
 
